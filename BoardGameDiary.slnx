@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BoardGameDiary.App\BoardGameDiary.App.csproj" />
+  <Project Path="BoardGameDiary.Data/BoardGameDiary.Data.csproj" />
+</Solution>
