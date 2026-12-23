@@ -1,9 +1,12 @@
-﻿namespace BoardGameDiary;
+﻿using BoardGameDiary.UI;
+
+namespace BoardGameDiary;
 
 class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        ConsoleMenu menu = new ConsoleMenu();
+        menu.Run();
     }
 }
