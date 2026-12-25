@@ -249,6 +249,6 @@ After setup, try these checks in a disposable local database:
 
 ## Author
 
-**Berk B. Manolov** And **Codex** — school C# / database project.
+**Berk B. Manolov** — school C# / database project.
 
 Repository: [BerkManolov27/BoardGameDiary](https://github.com/BerkManolov27/BoardGameDiary)
